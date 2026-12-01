@@ -1,0 +1,262 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "method": "real pointerdown/up",
+  "records": [
+    {
+      "level": "subtle",
+      "viewport": "desktop",
+      "before": {
+        "transform": "none",
+        "inline": "",
+        "rect": {
+          "x": 45,
+          "y": 760.625,
+          "width": 180,
+          "height": 46,
+          "top": 760.625,
+          "right": 225,
+          "bottom": 806.625,
+          "left": 45
+        }
+      },
+      "held": {
+        "transform": "matrix(0.97, 0, 0, 0.97, 0, 0)",
+        "inline": "",
+        "rect": {
+          "x": 47.69999694824219,
+          "y": 761.3150024414062,
+          "width": 174.60000610351562,
+          "height": 44.6199951171875,
+          "top": 761.3150024414062,
+          "right": 222.3000030517578,
+          "bottom": 805.9349975585938,
+          "left": 47.69999694824219
+        }
+      },
+      "released": {
+        "transform": "none",
+        "inline": "",
+        "rect": {
+          "x": 45,
+          "y": 760.625,
+          "width": 180,
+          "height": 46,
+          "top": 760.625,
+          "right": 225,
+          "bottom": 806.625,
+          "left": 45
+        }
+      },
+      "settled": {
+        "transform": "none",
+        "inline": "",
+        "rect": {
+          "x": 45,
+          "y": 760.625,
+          "width": 180,
+          "height": 46,
+          "top": 760.625,
+          "right": 225,
+          "bottom": 806.625,
+          "left": 45
+        }
+      },
+      "images": [
+        "spring-real-subtle-held-desktop.png",
+        "spring-real-subtle-release-desktop.png"
+      ]
+    },
+    {
+      "level": "balanced",
+      "viewport": "desktop",
+      "before": {
+        "transform": "none",
+        "inline": "",
+        "rect": {
+          "x": 239,
+          "y": 760.625,
+          "width": 188.875,
+          "height": 46,
+          "top": 760.625,
+          "right": 427.875,
+          "bottom": 806.625,
+          "left": 239
+        }
+      },
+      "held": {
+        "transform": "matrix(0.97, 0, 0, 0.97, 0, 0)",
+        "inline": "rotate(0deg) scale(1.04582, 0.898172)",
+        "rect": {
+          "x": 241.8331298828125,
+          "y": 761.3150024414062,
+          "width": 183.208740234375,
+          "height": 44.6199951171875,
+          "top": 761.3150024414062,
+          "right": 425.0418701171875,
+          "bottom": 805.9349975585938,
+          "left": 241.8331298828125
+        }
+      },
+      "released": {
+        "transform": "none",
+        "inline": "rotate(0deg) scale(0.994327, 1.01261)",
+        "rect": {
+          "x": 239,
+          "y": 760.625,
+          "width": 188.875,
+          "height": 46,
+          "top": 760.625,
+          "right": 427.875,
+          "bottom": 806.625,
+          "left": 239
+        }
+      },
+      "settled": {
+        "transform": "none",
+        "inline": "",
+        "rect": {
+          "x": 239,
+          "y": 760.625,
+          "width": 188.875,
+          "height": 46,
+          "top": 760.625,
+          "right": 427.875,
+          "bottom": 806.625,
+          "left": 239
+        }
+      },
+      "images": [
+        "spring-real-balanced-held-desktop.png",
+        "spring-real-balanced-release-desktop.png"
+      ]
+    },
+    {
+      "level": "expressive",
+      "viewport": "desktop",
+      "before": {
+        "transform": "none",
+        "inline": "",
+        "rect": {
+          "x": 441.875,
+          "y": 760.625,
+          "width": 196.84375,
+          "height": 46,
+          "top": 760.625,
+          "right": 638.71875,
+          "bottom": 806.625,
+          "left": 441.875
+        }
+      },
+      "held": {
+        "transform": "matrix(0.97, 0, 0, 0.97, 0, 0)",
+        "inline": "rotate(0deg) scale(1.08744, 0.841017)",
+        "rect": {
+          "x": 444.82763671875,
+          "y": 761.3150024414062,
+          "width": 190.9384765625,
+          "height": 44.6199951171875,
+          "top": 761.3150024414062,
+          "right": 635.76611328125,
+          "bottom": 805.9349975585938,
+          "left": 444.82763671875
+        }
+      },
+      "released": {
+        "transform": "none",
+        "inline": "rotate(0deg) scale(0.979517, 1.03724)",
+        "rect": {
+          "x": 441.875,
+          "y": 760.625,
+          "width": 196.84375,
+          "height": 46,
+          "top": 760.625,
+          "right": 638.71875,
+          "bottom": 806.625,
+          "left": 441.875
+        }
+      },
+      "settled": {
+        "transform": "none",
+        "inline": "",
+        "rect": {
+          "x": 441.875,
+          "y": 760.625,
+          "width": 196.84375,
+          "height": 46,
+          "top": 760.625,
+          "right": 638.71875,
+          "bottom": 806.625,
+          "left": 441.875
+        }
+      },
+      "images": [
+        "spring-real-expressive-held-desktop.png",
+        "spring-real-expressive-release-desktop.png"
+      ]
+    },
+    {
+      "level": "balanced",
+      "viewport": "mobile",
+      "before": {
+        "transform": "none",
+        "inline": "",
+        "rect": {
+          "x": 33,
+          "y": 678.703125,
+          "width": 324,
+          "height": 41,
+          "top": 678.703125,
+          "right": 357,
+          "bottom": 719.703125,
+          "left": 33
+        }
+      },
+      "held": {
+        "transform": "matrix(0.97, 0, 0, 0.97, 0, 0)",
+        "inline": "rotate(0deg) scale(1.05074, 0.887239)",
+        "rect": {
+          "x": 37.86000061035156,
+          "y": 679.318115234375,
+          "width": 314.280029296875,
+          "height": 39.77001953125,
+          "top": 679.318115234375,
+          "right": 352.14002990722656,
+          "bottom": 719.088134765625,
+          "left": 37.86000061035156
+        }
+      },
+      "released": {
+        "transform": "none",
+        "inline": "rotate(0deg) scale(0.99764, 1.00524)",
+        "rect": {
+          "x": 33,
+          "y": 678.703125,
+          "width": 324,
+          "height": 41,
+          "top": 678.703125,
+          "right": 357,
+          "bottom": 719.703125,
+          "left": 33
+        }
+      },
+      "settled": {
+        "transform": "none",
+        "inline": "",
+        "rect": {
+          "x": 33,
+          "y": 678.703125,
+          "width": 324,
+          "height": 41,
+          "top": 678.703125,
+          "right": 357,
+          "bottom": 719.703125,
+          "left": 33
+        }
+      },
+      "images": [
+        "spring-real-balanced-held-mobile.png",
+        "spring-real-balanced-release-mobile.png"
+      ]
+    }
+  ]
+}

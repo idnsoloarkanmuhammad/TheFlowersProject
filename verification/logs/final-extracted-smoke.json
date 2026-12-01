@@ -1,0 +1,43 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "method": "Playwright set_content with HTML, CSS and JavaScript loaded from the extracted ZIP directory",
+  "local_http_navigation": {
+    "status": "BLOCKED_BY_ENVIRONMENT",
+    "detail": "Chromium returned ERR_BLOCKED_BY_ADMINISTRATOR for localhost navigation; no HTTP smoke-test pass is claimed."
+  },
+  "tests": [
+    {
+      "name": "Extracted HTML/CSS/JS load and instantiate Sakuga across 15 controls",
+      "status": "PASS",
+      "controls": {
+        "replay": 15,
+        "pause": 15,
+        "palette": 15
+      },
+      "sakuga_loaded": true,
+      "ready_state": "complete"
+    },
+    {
+      "name": "Extracted native Replay/Palette/Pause/Resume interactions",
+      "status": "PASS",
+      "primitive_calls": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 1,
+        "ring": 2,
+        "kira": 1,
+        "wob": 1,
+        "lines": 1,
+        "ticks": 1
+      },
+      "native_states": {
+        "pause_pressed": true,
+        "resume_pressed": false,
+        "palette_name": "Porcelain"
+      }
+    }
+  ],
+  "page_errors": [],
+  "console_errors": [],
+  "status": "PASS"
+}

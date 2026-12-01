@@ -1,0 +1,570 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "primitive_samples": 44,
+  "letter_samples": 12,
+  "records": [
+    {
+      "type": "primitive",
+      "name": "burst",
+      "level": "subtle",
+      "viewport": "desktop",
+      "screenshot": "primitive-burst-subtle-desktop.png",
+      "canvas": true,
+      "pixels": 1229,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "burst",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "primitive-burst-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 2541,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "burst",
+      "level": "expressive",
+      "viewport": "desktop",
+      "screenshot": "primitive-burst-expressive-desktop.png",
+      "canvas": true,
+      "pixels": 2459,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "puff",
+      "level": "subtle",
+      "viewport": "desktop",
+      "screenshot": "primitive-puff-subtle-desktop.png",
+      "canvas": true,
+      "pixels": 230,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "puff",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "primitive-puff-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 350,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "puff",
+      "level": "expressive",
+      "viewport": "desktop",
+      "screenshot": "primitive-puff-expressive-desktop.png",
+      "canvas": true,
+      "pixels": 676,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "shards",
+      "level": "subtle",
+      "viewport": "desktop",
+      "screenshot": "primitive-shards-subtle-desktop.png",
+      "canvas": true,
+      "pixels": 79,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "shards",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "primitive-shards-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 113,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "shards",
+      "level": "expressive",
+      "viewport": "desktop",
+      "screenshot": "primitive-shards-expressive-desktop.png",
+      "canvas": true,
+      "pixels": 172,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "ring",
+      "level": "subtle",
+      "viewport": "desktop",
+      "screenshot": "primitive-ring-subtle-desktop.png",
+      "canvas": true,
+      "pixels": 231,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "ring",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "primitive-ring-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 317,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "ring",
+      "level": "expressive",
+      "viewport": "desktop",
+      "screenshot": "primitive-ring-expressive-desktop.png",
+      "canvas": true,
+      "pixels": 479,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "splash",
+      "level": "subtle",
+      "viewport": "desktop",
+      "screenshot": "primitive-splash-subtle-desktop.png",
+      "canvas": true,
+      "pixels": 422,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "splash",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "primitive-splash-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 415,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "splash",
+      "level": "expressive",
+      "viewport": "desktop",
+      "screenshot": "primitive-splash-expressive-desktop.png",
+      "canvas": true,
+      "pixels": 404,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "slash",
+      "level": "subtle",
+      "viewport": "desktop",
+      "screenshot": "primitive-slash-subtle-desktop.png",
+      "canvas": true,
+      "pixels": 95,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "slash",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "primitive-slash-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 162,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "slash",
+      "level": "expressive",
+      "viewport": "desktop",
+      "screenshot": "primitive-slash-expressive-desktop.png",
+      "canvas": true,
+      "pixels": 211,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "lines",
+      "level": "subtle",
+      "viewport": "desktop",
+      "screenshot": "primitive-lines-subtle-desktop.png",
+      "canvas": true,
+      "pixels": 17,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "lines",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "primitive-lines-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 94,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "lines",
+      "level": "expressive",
+      "viewport": "desktop",
+      "screenshot": "primitive-lines-expressive-desktop.png",
+      "canvas": true,
+      "pixels": 39,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "ticks",
+      "level": "subtle",
+      "viewport": "desktop",
+      "screenshot": "primitive-ticks-subtle-desktop.png",
+      "canvas": true,
+      "pixels": 28,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "ticks",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "primitive-ticks-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 31,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "ticks",
+      "level": "expressive",
+      "viewport": "desktop",
+      "screenshot": "primitive-ticks-expressive-desktop.png",
+      "canvas": true,
+      "pixels": 60,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "donut",
+      "level": "subtle",
+      "viewport": "desktop",
+      "screenshot": "primitive-donut-subtle-desktop.png",
+      "canvas": true,
+      "pixels": 134,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "donut",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "primitive-donut-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 295,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "donut",
+      "level": "expressive",
+      "viewport": "desktop",
+      "screenshot": "primitive-donut-expressive-desktop.png",
+      "canvas": true,
+      "pixels": 292,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "wob",
+      "level": "subtle",
+      "viewport": "desktop",
+      "screenshot": "primitive-wob-subtle-desktop.png",
+      "canvas": true,
+      "pixels": 92,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "wob",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "primitive-wob-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 101,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "wob",
+      "level": "expressive",
+      "viewport": "desktop",
+      "screenshot": "primitive-wob-expressive-desktop.png",
+      "canvas": true,
+      "pixels": 119,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "kira",
+      "level": "subtle",
+      "viewport": "desktop",
+      "screenshot": "primitive-kira-subtle-desktop.png",
+      "canvas": true,
+      "pixels": 33,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "kira",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "primitive-kira-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 43,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "kira",
+      "level": "expressive",
+      "viewport": "desktop",
+      "screenshot": "primitive-kira-expressive-desktop.png",
+      "canvas": true,
+      "pixels": 49,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "don",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "letter-don-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 544,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "gogo",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "letter-gogo-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 239,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "kachi",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "letter-kachi-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 233,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "pon",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "letter-pon-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 288,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "shu",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "letter-shu-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 195,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "zuza",
+      "level": "balanced",
+      "viewport": "desktop",
+      "screenshot": "letter-zuza-balanced-desktop.png",
+      "canvas": true,
+      "pixels": 165,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "burst",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "primitive-burst-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 1095,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "puff",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "primitive-puff-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 339,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "shards",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "primitive-shards-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 109,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "ring",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "primitive-ring-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 288,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "splash",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "primitive-splash-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 389,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "slash",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "primitive-slash-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 124,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "lines",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "primitive-lines-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 57,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "ticks",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "primitive-ticks-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 33,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "donut",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "primitive-donut-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 225,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "wob",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "primitive-wob-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 102,
+      "calm": false
+    },
+    {
+      "type": "primitive",
+      "name": "kira",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "primitive-kira-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 38,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "don",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "letter-don-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 161,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "gogo",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "letter-gogo-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 233,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "kachi",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "letter-kachi-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 143,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "pon",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "letter-pon-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 200,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "shu",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "letter-shu-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 135,
+      "calm": false
+    },
+    {
+      "type": "letter",
+      "name": "zuza",
+      "level": "balanced",
+      "viewport": "mobile",
+      "screenshot": "letter-zuza-balanced-mobile.png",
+      "canvas": true,
+      "pixels": 185,
+      "calm": false
+    }
+  ],
+  "page_errors": [],
+  "failures": [],
+  "status": "PASS"
+}

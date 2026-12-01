@@ -1,0 +1,205 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "screenshots": 22,
+  "page_errors": [],
+  "records": [
+    {
+      "viewport": "desktop",
+      "composition": "replay-a1",
+      "screenshot": "composition-replay-a1-desktop.png",
+      "canvas": true,
+      "pixels": 1432,
+      "calm": false,
+      "scrollY": 2179
+    },
+    {
+      "viewport": "desktop",
+      "composition": "replay-a2",
+      "screenshot": "composition-replay-a2-desktop.png",
+      "canvas": true,
+      "pixels": 191,
+      "calm": false,
+      "scrollY": 2179
+    },
+    {
+      "viewport": "desktop",
+      "composition": "replay-a3-don",
+      "screenshot": "composition-replay-a3-don-desktop.png",
+      "canvas": true,
+      "pixels": 1351,
+      "calm": false,
+      "scrollY": 2179
+    },
+    {
+      "viewport": "desktop",
+      "composition": "replay-a3-gogo",
+      "screenshot": "composition-replay-a3-gogo-desktop.png",
+      "canvas": true,
+      "pixels": 767,
+      "calm": false,
+      "scrollY": 2179
+    },
+    {
+      "viewport": "desktop",
+      "composition": "replay-a4",
+      "screenshot": "composition-replay-a4-desktop.png",
+      "canvas": true,
+      "pixels": 279,
+      "calm": false,
+      "scrollY": 2179
+    },
+    {
+      "viewport": "desktop",
+      "composition": "replay-a5-signature",
+      "screenshot": "composition-replay-a5-signature-desktop.png",
+      "canvas": true,
+      "pixels": 1579,
+      "calm": false,
+      "scrollY": 2179
+    },
+    {
+      "viewport": "desktop",
+      "composition": "palette-b1",
+      "screenshot": "composition-palette-b1-desktop.png",
+      "canvas": true,
+      "pixels": 615,
+      "calm": false,
+      "scrollY": 3165
+    },
+    {
+      "viewport": "desktop",
+      "composition": "palette-b2",
+      "screenshot": "composition-palette-b2-desktop.png",
+      "canvas": true,
+      "pixels": 931,
+      "calm": false,
+      "scrollY": 3165
+    },
+    {
+      "viewport": "desktop",
+      "composition": "palette-b3",
+      "screenshot": "composition-palette-b3-desktop.png",
+      "canvas": true,
+      "pixels": 315,
+      "calm": false,
+      "scrollY": 3165
+    },
+    {
+      "viewport": "desktop",
+      "composition": "pause-c1",
+      "screenshot": "composition-pause-c1-desktop.png",
+      "canvas": true,
+      "pixels": 459,
+      "calm": false,
+      "scrollY": 3165
+    },
+    {
+      "viewport": "desktop",
+      "composition": "resume-c2",
+      "screenshot": "composition-resume-c2-desktop.png",
+      "canvas": true,
+      "pixels": 287,
+      "calm": false,
+      "scrollY": 3165
+    },
+    {
+      "viewport": "mobile",
+      "composition": "replay-a1",
+      "screenshot": "composition-replay-a1-mobile.png",
+      "canvas": true,
+      "pixels": 1425,
+      "calm": false,
+      "scrollY": 3136
+    },
+    {
+      "viewport": "mobile",
+      "composition": "replay-a2",
+      "screenshot": "composition-replay-a2-mobile.png",
+      "canvas": true,
+      "pixels": 294,
+      "calm": false,
+      "scrollY": 3136
+    },
+    {
+      "viewport": "mobile",
+      "composition": "replay-a3-don",
+      "screenshot": "composition-replay-a3-don-mobile.png",
+      "canvas": true,
+      "pixels": 1511,
+      "calm": false,
+      "scrollY": 3136
+    },
+    {
+      "viewport": "mobile",
+      "composition": "replay-a3-gogo",
+      "screenshot": "composition-replay-a3-gogo-mobile.png",
+      "canvas": true,
+      "pixels": 896,
+      "calm": false,
+      "scrollY": 3136
+    },
+    {
+      "viewport": "mobile",
+      "composition": "replay-a4",
+      "screenshot": "composition-replay-a4-mobile.png",
+      "canvas": true,
+      "pixels": 200,
+      "calm": false,
+      "scrollY": 3136
+    },
+    {
+      "viewport": "mobile",
+      "composition": "replay-a5-signature",
+      "screenshot": "composition-replay-a5-signature-mobile.png",
+      "canvas": true,
+      "pixels": 1599,
+      "calm": false,
+      "scrollY": 3136
+    },
+    {
+      "viewport": "mobile",
+      "composition": "palette-b1",
+      "screenshot": "composition-palette-b1-mobile.png",
+      "canvas": true,
+      "pixels": 496,
+      "calm": false,
+      "scrollY": 3938
+    },
+    {
+      "viewport": "mobile",
+      "composition": "palette-b2",
+      "screenshot": "composition-palette-b2-mobile.png",
+      "canvas": true,
+      "pixels": 644,
+      "calm": false,
+      "scrollY": 3938
+    },
+    {
+      "viewport": "mobile",
+      "composition": "palette-b3",
+      "screenshot": "composition-palette-b3-mobile.png",
+      "canvas": true,
+      "pixels": 366,
+      "calm": false,
+      "scrollY": 3938
+    },
+    {
+      "viewport": "mobile",
+      "composition": "pause-c1",
+      "screenshot": "composition-pause-c1-mobile.png",
+      "canvas": true,
+      "pixels": 422,
+      "calm": false,
+      "scrollY": 3938
+    },
+    {
+      "viewport": "mobile",
+      "composition": "resume-c2",
+      "screenshot": "composition-resume-c2-mobile.png",
+      "canvas": true,
+      "pixels": 191,
+      "calm": false,
+      "scrollY": 3938
+    }
+  ]
+}

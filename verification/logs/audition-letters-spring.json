@@ -1,0 +1,81 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "records": [
+    {
+      "kind": "letter",
+      "name": "don",
+      "viewport": "desktop",
+      "file": "letter-don-balanced-desktop.png"
+    },
+    {
+      "kind": "letter",
+      "name": "gogo",
+      "viewport": "desktop",
+      "file": "letter-gogo-balanced-desktop.png"
+    },
+    {
+      "kind": "letter",
+      "name": "kachi",
+      "viewport": "desktop",
+      "file": "letter-kachi-balanced-desktop.png"
+    },
+    {
+      "kind": "letter",
+      "name": "pon",
+      "viewport": "desktop",
+      "file": "letter-pon-balanced-desktop.png"
+    },
+    {
+      "kind": "letter",
+      "name": "shu",
+      "viewport": "desktop",
+      "file": "letter-shu-balanced-desktop.png"
+    },
+    {
+      "kind": "letter",
+      "name": "zuza",
+      "viewport": "desktop",
+      "file": "letter-zuza-balanced-desktop.png"
+    },
+    {
+      "kind": "spring",
+      "name": "squashy",
+      "level": "subtle",
+      "viewport": "desktop",
+      "file": "spring-subtle-desktop.png"
+    },
+    {
+      "kind": "spring",
+      "name": "squashy",
+      "level": "balanced",
+      "viewport": "desktop",
+      "file": "spring-balanced-desktop.png"
+    },
+    {
+      "kind": "spring",
+      "name": "squashy",
+      "level": "expressive",
+      "viewport": "desktop",
+      "file": "spring-expressive-desktop.png"
+    },
+    {
+      "kind": "letter",
+      "name": "don",
+      "viewport": "mobile",
+      "file": "letter-don-balanced-mobile.png"
+    },
+    {
+      "kind": "letter",
+      "name": "gogo",
+      "viewport": "mobile",
+      "file": "letter-gogo-balanced-mobile.png"
+    },
+    {
+      "kind": "spring",
+      "name": "squashy",
+      "level": "balanced",
+      "viewport": "mobile",
+      "file": "spring-balanced-mobile.png"
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sakuga VFX audition board | The Flowers Project v4</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../studies.css">
+  <link rel="stylesheet" href="../apple.css">
+  <style>
+    :root { color-scheme: dark; }
+    body { min-width: 320px; margin: 0; padding: 36px 24px 72px; background: #000; color: #f5f5f7; font-family: var(--font-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif); }
+    .audition-shell { width: min(1440px, 100%); margin: 0 auto; }
+    .audition-header { display: grid; gap: 8px; margin: 0 0 26px; }
+    .audition-header h1 { margin: 0; font-size: clamp(26px, 3vw, 38px); line-height: 1.1; font-weight: 600; letter-spacing: -.03em; }
+    .audition-header p { max-width: 760px; margin: 0; color: #a1a1a6; font-size: 14px; line-height: 1.55; }
+    .audition-section { margin-top: 44px; }
+    .audition-section h2 { margin: 0 0 8px; font-size: 20px; font-weight: 600; letter-spacing: -.02em; }
+    .audition-section > p { max-width: 820px; margin: 0 0 18px; color: #a1a1a6; font-size: 13px; line-height: 1.55; }
+    .production-frame { display: block; width: 100%; height: 900px; border: 1px solid rgba(255,255,255,.14); border-radius: 8px; background: #000; }
+    .composition-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+    .composition-group { display: grid; gap: 6px; padding: 12px; border: 1px solid rgba(255,255,255,.12); border-radius: 8px; background: #111112; }
+    .composition-group h3 { margin: 0 0 4px; font-size: 12px; color: #a1a1a6; font-weight: 600; }
+    .composition-group button, .primitive-card button, .letter-card button { min-height: 40px; cursor: pointer; }
+    .composition-group button { font-size: 12px; padding: 8px 10px; }
+    .primitive-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .primitive-card { display: grid; gap: 10px; padding: 14px; border: 1px solid rgba(255,255,255,.12); border-radius: 8px; background: #111112; }
+    .primitive-card header { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+    .primitive-card h3 { margin: 0; font-size: 15px; font-weight: 600; }
+    .primitive-card small { color: #86868b; font-size: 11px; }
+    .primitive-card p { margin: 0; min-height: 34px; color: #a1a1a6; font-size: 12px; line-height: 1.45; }
+    .sample-buttons { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+    .sample-buttons button { min-width: 0; padding: 7px 4px; font-size: 11px; }
+    .letter-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .letter-card { display: grid; gap: 10px; padding: 14px; border: 1px solid rgba(255,255,255,.12); border-radius: 8px; background: #111112; }
+    .letter-card header { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+    .letter-card h3 { margin: 0; font-size: 15px; font-weight: 600; }
+    .letter-card p { margin: 0; color: #a1a1a6; font-size: 12px; line-height: 1.45; }
+    .spring-stage { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 20px; border: 1px solid rgba(255,255,255,.12); border-radius: 8px; background: #111112; }
+    .spring-stage .spring-demo { min-width: 180px; }
+    .spring-levels { display: flex; gap: 6px; flex-wrap: wrap; }
+    .spring-levels button { min-height: 40px; }
+    .audition-status { position: fixed; z-index: 20; right: 12px; bottom: 12px; max-width: min(400px, calc(100vw - 24px)); padding: 8px 12px; border: 1px solid rgba(255,255,255,.18); border-radius: 6px; background: #161617; color: #f5f5f7; font-size: 12px; }
+    body > canvas.sakuga-fx { z-index: 10; }
+    @media (max-width: 900px) {
+      body { padding: 24px 16px 56px; }
+      .production-frame { height: 820px; }
+      .primitive-grid, .letter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .composition-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      body { padding: 20px 12px 48px; }
+      .production-frame { height: 780px; }
+      .primitive-grid, .letter-grid, .composition-grid { grid-template-columns: 1fr; }
+      .spring-stage { align-items: stretch; }
+      .spring-stage .spring-demo { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="audition-shell">
+    <header class="audition-header">
+      <p class="eyebrow">The Flowers Project v4 / internal test harness</p>
+      <h1>Sakuga VFX audition board</h1>
+      <p>Compare the pinned Sakuga primitives and action compositions beside the real study controls. This board is local-only and is not linked from the production navigation.</p>
+    </header>
+
+    <section class="audition-section" aria-labelledby="context-title">
+      <h2 id="context-title">Production context</h2>
+      <p>The frame below loads the unmodified Stage 1 prototype website. Composition buttons invoke its native controls first, then render the selected Sakuga response in the same page context.</p>
+      <iframe id="production-preview" class="production-frame" src="../index.html#top" title="The Flowers Project v4 study preview"></iframe>
+      <div class="composition-grid" aria-label="Interaction composition audition">
+        <section class="composition-group" aria-label="Replay compositions">
+          <h3>Replay</h3>
+          <button class="button button-primary" type="button" data-composition="replay-a1">A1 · Impact bloom</button>
+          <button class="button button-primary" type="button" data-composition="replay-a2">A2 · Motion cut</button>
+          <button class="button button-primary" type="button" data-composition="replay-a3-don">A3 · Lettering DON</button>
+          <button class="button button-primary" type="button" data-composition="replay-a3-gogo">A3 · Lettering GOGO</button>
+          <button class="button button-primary" type="button" data-composition="replay-a4">A4 · Petal fragments</button>
+          <button class="button button-primary" type="button" data-composition="replay-a5-signature">A5 · Signature bloom + DON</button>
+        </section>
+        <section class="composition-group" aria-label="Palette compositions">
+          <h3>Palette</h3>
+          <button class="button button-primary" type="button" data-composition="palette-b1">B1 · Ring and glint</button>
+          <button class="button button-primary" type="button" data-composition="palette-b2">B2 · Small splash</button>
+          <button class="button button-primary" type="button" data-composition="palette-b3">B3 · Soft smoke ring</button>
+        </section>
+        <section class="composition-group" aria-label="Pause and resume compositions">
+          <h3>Pause / Resume</h3>
+          <button class="button button-primary" type="button" data-composition="pause-c1">C1 · Pause wobble</button>
+          <button class="button button-primary" type="button" data-composition="resume-c2">C2 · Resume motion</button>
+        </section>
+      </div>
+    </section>
+
+    <section class="audition-section" aria-labelledby="primitive-title">
+      <h2 id="primitive-title">Primitive library</h2>
+      <p>Each primitive is triggered independently at three intensity levels. Values are audition settings, not production settings.</p>
+      <div id="primitive-grid" class="primitive-grid"></div>
+    </section>
+
+    <section class="audition-section" aria-labelledby="lettering-title">
+      <h2 id="lettering-title">Sound-effect lettering</h2>
+      <p>All six words available in the pinned core are shown in the native project button context. Compare actual glyph shape, width, color, and visual weight before choosing a production word.</p>
+      <div id="letter-grid" class="letter-grid"></div>
+    </section>
+
+    <section class="audition-section" aria-labelledby="spring-title">
+      <h2 id="spring-title">Native button spring</h2>
+      <p>This section uses the upstream <code>squashy()</code> helper. It writes to <code>transform</code>, so the production candidate must be compared against the site's existing active transform before adoption.</p>
+      <div class="spring-stage">
+        <button class="button button-primary spring-demo" type="button" data-spring-level="subtle">Subtle · press and release</button>
+        <button class="button button-primary spring-demo" type="button" data-spring-level="balanced">Balanced · press and release</button>
+        <button class="button button-primary spring-demo" type="button" data-spring-level="expressive">Expressive · press and release</button>
+      </div>
+    </section>
+
+    <section class="audition-section" aria-labelledby="spring-api-title">
+      <h2 id="spring-api-title">Spring API adapter · CSS individual scale</h2>
+      <p>Compare the pinned <code>Spring</code> primitive on native buttons without writing to the site's existing <code>transform</code>. One temporary RAF manager is active only while a button settles.</p>
+      <div class="spring-stage">
+        <button class="button button-primary spring-demo" type="button" data-spring-api-level="subtle">Subtle · Spring release</button>
+        <button class="button button-primary spring-demo" type="button" data-spring-api-level="balanced">Balanced · Spring release</button>
+        <button class="button button-primary spring-demo" type="button" data-spring-api-level="expressive">Expressive · Spring release</button>
+      </div>
+    </section>
+  </main>
+  <p id="audition-status" class="audition-status" role="status" aria-live="polite">Ready. Select an audition to render a transient effect.</p>
+
+  <script src="../vendor/sakuga-vfx/core.js"></script>
+  <script>
+    (() => {
+      'use strict';
+      const fx = window.SakugaFX;
+      const status = document.getElementById('audition-status');
+      const frame = document.getElementById('production-preview');
+      const defaultColors = { fill: '#f5f5f7', shade: '#a1a1a6', line: '#f5f5f7', accent: '#2997FF', ink: '#f5f5f7', sfx: ['#2997FF', '#f5f5f7'] };
+      const setPalette = (api, swatches) => {
+        const colors = Array.isArray(swatches) && swatches.length >= 2 ? {
+          fill: swatches[2] || '#f5f5f7', shade: swatches[1], line: '#f5f5f7', accent: swatches[1], ink: '#f5f5f7', sfx: [swatches[1], '#f5f5f7']
+        } : defaultColors;
+        Object.assign(api.P, colors);
+      };
+      setPalette(fx);
+
+      const effects = {
+        burst: {
+          purpose: 'Impact shape and release.',
+          levels: [
+            { label: 'Subtle', args: { r: 21, spikes: 9, life: .62 } },
+            { label: 'Balanced', args: { r: 31, spikes: 11, life: .68 } },
+            { label: 'Expressive', args: { r: 42, spikes: 13, life: .82 } }
+          ]
+        },
+        puff: {
+          purpose: 'Soft smoke puff with a small follow-through.',
+          levels: [
+            { label: 'Subtle', args: { n: 4, size: 6, vy: -6, life: .68, spread: .62 } },
+            { label: 'Balanced', args: { n: 5, size: 8, vy: -9, life: .78, spread: .78 } },
+            { label: 'Expressive', args: { n: 6, size: 11, vy: -13, life: .88, spread: .9 } }
+          ]
+        },
+        shards: {
+          purpose: 'Low-count fragments, checked for a botanical fit.',
+          levels: [
+            { label: 'Subtle', args: { n: 3, speed: 58, size: 2.5, life: .68, arc: .65, grav: 90 } },
+            { label: 'Balanced', args: { n: 4, speed: 78, size: 3, life: .78, arc: .75, grav: 100 } },
+            { label: 'Expressive', args: { n: 5, speed: 104, size: 3.5, life: .88, arc: .85, grav: 120 } }
+          ]
+        },
+        ring: {
+          purpose: 'Outline pulse for a state or palette change.',
+          levels: [
+            { label: 'Subtle', args: { rx: 16, ry: 7, life: .66, w: 1.7 } },
+            { label: 'Balanced', args: { rx: 21, ry: 9, life: .76, w: 2.2 } },
+            { label: 'Expressive', args: { rx: 27, ry: 12, life: .86, w: 2.8 } }
+          ]
+        },
+        splash: {
+          purpose: 'Small spreading transition, not a decorative splash.',
+          levels: [
+            { label: 'Subtle', args: { w: 18, h: 8, life: .7 } },
+            { label: 'Balanced', args: { w: 24, h: 10, life: .8 } },
+            { label: 'Expressive', args: { w: 30, h: 13, life: .9 } }
+          ]
+        },
+        slash: {
+          purpose: 'Short sweep line, not an attack motif.',
+          levels: [
+            { label: 'Subtle', args: { len: 30, ang: -.18, life: .6, thick: 3 } },
+            { label: 'Balanced', args: { len: 42, ang: -.18, life: .7, thick: 4.2 } },
+            { label: 'Expressive', args: { len: 54, ang: -.18, life: .8, thick: 5.4 } }
+          ]
+        },
+        lines: {
+          purpose: 'Directional motion cue for resume and replay.',
+          levels: [
+            { label: 'Subtle', args: { n: 3, dir: Math.PI, len: 19, spread: 9, life: .6 } },
+            { label: 'Balanced', args: { n: 4, dir: Math.PI, len: 28, spread: 12, life: .7 } },
+            { label: 'Expressive', args: { n: 5, dir: Math.PI, len: 36, spread: 16, life: .8 } }
+          ]
+        },
+        ticks: {
+          purpose: 'Accent marks, retained as a baseline comparator.',
+          levels: [
+            { label: 'Subtle', args: { n: 3, r: 7, len: 4, dir: 0, life: .58, fan: .28 } },
+            { label: 'Balanced', args: { n: 3, r: 9, len: 5, dir: 0, life: .68, fan: .32 } },
+            { label: 'Expressive', args: { n: 4, r: 11, len: 6, dir: 0, life: .78, fan: .38 } }
+          ]
+        },
+        donut: {
+          purpose: 'Soft smoke ring with a controlled drift.',
+          levels: [
+            { label: 'Subtle', args: { r: 7, vx: 5, vy: -7, life: .72, tilt: -.18 } },
+            { label: 'Balanced', args: { r: 10, vx: 7, vy: -10, life: .82, tilt: -.18 } },
+            { label: 'Expressive', args: { r: 13, vx: 9, vy: -13, life: .92, tilt: -.18 } }
+          ]
+        },
+        wob: {
+          purpose: 'Settling marks for a pause state.',
+          levels: [
+            { label: 'Subtle', args: { r: 8, life: .6 } },
+            { label: 'Balanced', args: { r: 10, life: .68 } },
+            { label: 'Expressive', args: { r: 13, life: .78 } }
+          ]
+        },
+        kira: {
+          purpose: 'Small glint for a change of palette.',
+          levels: [
+            { label: 'Subtle', args: { r: 5, life: .64 } },
+            { label: 'Balanced', args: { r: 7, life: .8 } },
+            { label: 'Expressive', args: { r: 9, life: .9 } }
+          ]
+        }
+      };
+
+      function pointFor(button) {
+        const point = fx.at(button, 1, .5);
+        return { x: point.x + 14, y: point.y, top: point.y - 7 };
+      }
+      function runPrimitive(button, name, level) {
+        if (fx.calm) return;
+        const effect = effects[name];
+        if (!effect) return;
+        const args = effect.levels[level].args;
+        const point = pointFor(button);
+        if (name === 'sfx') fx.sfx(args.word, point.x + 9, point.y - 18, { size: args.size, life: args.life, col: '#2997FF', edge: '#f5f5f7' });
+        else fx[name](point.x, point.y, args);
+        status.textContent = `${name} / ${effect.levels[level].label} rendered.`;
+      }
+
+      const grid = document.getElementById('primitive-grid');
+      Object.entries(effects).forEach(([name, config]) => {
+        const card = document.createElement('article');
+        card.className = 'primitive-card';
+        card.innerHTML = `<header><h3>${name}()</h3><small>3 intensities</small></header><p>${config.purpose}</p><div class="sample-buttons"></div>`;
+        const buttons = card.querySelector('.sample-buttons');
+        config.levels.forEach((level, index) => {
+          const button = document.createElement('button');
+          button.type = 'button'; button.className = 'button button-primary'; button.textContent = level.label;
+          button.addEventListener('click', () => runPrimitive(button, name, index));
+          buttons.append(button);
+        });
+        grid.append(card);
+      });
+
+      const words = ['don', 'gogo', 'kachi', 'pon', 'shu', 'zuza'];
+      const letterGrid = document.getElementById('letter-grid');
+      words.forEach((word) => {
+        const card = document.createElement('article'); card.className = 'letter-card';
+        card.innerHTML = `<header><h3>${word}()</h3><small>upstream glyph</small></header><p>Compare scale and weight on a native project button.</p><div class="sample-buttons"></div>`;
+        const buttons = card.querySelector('.sample-buttons');
+        [24, 32, 40].forEach((size, index) => {
+          const button = document.createElement('button'); button.type = 'button'; button.className = 'button button-primary'; button.textContent = ['Subtle', 'Balanced', 'Expressive'][index];
+          button.addEventListener('click', () => {
+            if (fx.calm) return;
+            const point = pointFor(button); fx.sfx(word, point.x + 10, point.y - 17, { size, life: .82 + index * .08, col: '#2997FF', edge: '#f5f5f7' });
+            status.textContent = `sfx('${word}') / ${button.textContent} rendered.`;
+          });
+          buttons.append(button);
+        });
+        letterGrid.append(card);
+      });
+
+      // This audition-only driver advances squashy() only while at least one spring is moving.
+      const springHandles = new Map();
+      const springLevels = {
+        subtle: { low: .94, k: 500, d: 19, wide: .4 },
+        balanced: { low: .9, k: 480, d: 17, wide: .45 },
+        expressive: { low: .86, k: 520, d: 15, wide: .55 }
+      };
+      document.querySelectorAll('[data-spring-level]').forEach((button) => {
+        const options = springLevels[button.dataset.springLevel];
+        springHandles.set(button, fx.squashy(button, options));
+      });
+      const activeSprings = new Set();
+      window.__auditionSpringHandles = springHandles; window.__auditionActiveSprings = activeSprings;
+      let springRaf = 0, springLast = 0;
+      function startSpringLoop() {
+        if (springRaf) return;
+        springLast = performance.now();
+        const step = (now) => {
+          const dt = Math.min(.034, Math.max(0, (now - springLast) / 1000)); springLast = now;
+          for (const button of [...activeSprings]) {
+            const handle = springHandles.get(button); if (!handle) { activeSprings.delete(button); continue; }
+            handle.step(dt);
+            const settled = Math.abs(handle.s.x - 1) < .001 && Math.abs(handle.s.v) < .01 && Math.abs(handle.pop.x - 1) < .001 && Math.abs(handle.tilt.x) < .02;
+            if (settled) activeSprings.delete(button);
+          }
+          if (activeSprings.size) springRaf = requestAnimationFrame(step);
+          else springRaf = 0;
+        };
+        springRaf = requestAnimationFrame(step);
+      }
+      document.addEventListener('pointerdown', (event) => {
+        const button = event.target.closest('[data-spring-level]');
+        if (button && !button.disabled) { activeSprings.add(button); startSpringLoop(); }
+      });
+
+
+      // A production-shaped Spring candidate: CSS individual scale composes with
+      // the existing native transform rather than overwriting it.
+      const apiSpringLevels = {
+        subtle: { x: 1.016, y: 0.99, k: 500, d: 22 },
+        balanced: { x: 1.026, y: 0.978, k: 480, d: 20 },
+        expressive: { x: 1.04, y: 0.955, k: 520, d: 17 }
+      };
+      const apiSpringTasks = new Map();
+      let apiSpringRaf = 0, apiSpringLast = 0;
+      window.__auditionApiSpringTasks = apiSpringTasks;
+      function runApiSpringFrame(now) {
+        apiSpringRaf = 0;
+        if (fx.calm) { apiSpringTasks.clear(); return; }
+        const dt = Math.min(.034, Math.max(0, (now - apiSpringLast) / 1000));
+        apiSpringLast = now;
+        for (const [button, task] of apiSpringTasks) {
+          if (!button.isConnected) { apiSpringTasks.delete(button); continue; }
+          const sx = task.x.step(dt), sy = task.y.step(dt);
+          button.style.scale = `${sx.toFixed(4)} ${sy.toFixed(4)}`;
+          if (Math.abs(sx - 1) < .001 && Math.abs(task.x.v) < .01 && Math.abs(sy - 1) < .001 && Math.abs(task.y.v) < .01) {
+            button.style.scale = task.originalScale;
+            apiSpringTasks.delete(button);
+          }
+        }
+        if (apiSpringTasks.size) apiSpringRaf = requestAnimationFrame(runApiSpringFrame);
+      }
+      document.querySelectorAll('[data-spring-api-level]').forEach((button) => {
+        button.addEventListener('click', () => {
+          if (fx.calm) return;
+          const level = apiSpringLevels[button.dataset.springApiLevel];
+          const originalScale = button.style.scale;
+          const x = new fx.Spring(level.x, level.k, level.d); x.to = 1;
+          const y = new fx.Spring(level.y, level.k, level.d); y.to = 1;
+          apiSpringTasks.set(button, { x, y, originalScale });
+          button.style.scale = `${level.x} ${level.y}`;
+          if (!apiSpringRaf) { apiSpringLast = performance.now(); apiSpringRaf = requestAnimationFrame(runApiSpringFrame); }
+          status.textContent = `Spring API / ${button.dataset.springApiLevel} is settling.`;
+        });
+      });
+
+      function childFrame() { return frame.contentWindow; }
+      function childColors(win, study) {
+        let swatches = [];
+        const box = win.document.getElementById(`${study}-swatches`);
+        if (box) swatches = [...box.querySelectorAll('i')].map((el) => el.style.backgroundColor || win.getComputedStyle(el).backgroundColor).filter(Boolean);
+        if (swatches.length < 2) swatches = null;
+        const api = win.SakugaFX;
+        const colors = swatches ? { fill: swatches[2] || '#f5f5f7', shade: swatches[1], line: '#f5f5f7', accent: swatches[1], ink: '#f5f5f7', sfx: [swatches[1], '#f5f5f7'] } : defaultColors;
+        Object.assign(api.P, colors);
+      }
+      function childSpring(win, button, level = 'balanced') {
+        const api = win.SakugaFX;
+        if (!api || api.calm || !button || !('scale' in button.style)) return;
+        const cfg = springLevels[level];
+        const original = button.style.scale;
+        const x = new api.Spring(1 + (1 - cfg.low) * cfg.wide, 460, cfg.d);
+        const y = new api.Spring(cfg.low, cfg.k, cfg.d); x.to = 1; y.to = 1;
+        let last = performance.now();
+        const step = (now) => {
+          if (!button.isConnected || api.calm) { button.style.scale = original; return; }
+          const dt = Math.min(.034, Math.max(0, (now - last) / 1000)); last = now;
+          const sx = x.step(dt), sy = y.step(dt); button.style.scale = `${sx} ${sy}`;
+          const settled = Math.abs(sx - 1) < .001 && Math.abs(x.v) < .01 && Math.abs(sy - 1) < .001 && Math.abs(y.v) < .01;
+          if (settled) button.style.scale = original; else requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      }
+      function triggerNative(win, button) {
+        const api = win.SakugaFX, originalTicks = api.ticks;
+        try { api.ticks = () => {}; button.click(); }
+        finally { api.ticks = originalTicks; }
+      }
+      function addComposition(win, button, key) {
+        const api = win.SakugaFX, point = api.at(button, 1, .5), x = point.x + 12, y = point.y;
+        if (api.calm) return;
+        if (key.startsWith('replay')) childColors(win, 'top');
+        if (key.startsWith('palette')) childColors(win, 'peony');
+        if (key.startsWith('pause') || key.startsWith('resume')) childColors(win, 'peony');
+        switch (key) {
+          case 'replay-a1':
+            childSpring(win, button, 'balanced'); api.burst(x + 24, y - 1, { r: 22, spikes: 9, life: .68 }); api.puff(x + 30, y - 11, { n: 3, size: 5, vy: -5, life: .78, spread: .55 }); break;
+          case 'replay-a2':
+            childSpring(win, button, 'balanced'); api.slash(x + 8, y - 2, { len: 42, ang: -.18, life: .72, thick: 4 }); api.lines(x + 18, y + 2, { n: 3, dir: 0, len: 22, spread: 8, life: .62 }); break;
+          case 'replay-a3-don':
+            childSpring(win, button, 'balanced'); api.burst(x + 24, y - 1, { r: 19, spikes: 8, life: .64 }); api.sfx('don', x + 60, y - 18, { size: 34, life: .84, col: '#2997FF', edge: '#f5f5f7' }); break;
+          case 'replay-a5-signature':
+            childSpring(win, button, 'balanced'); api.burst(x + 24, y - 1, { r: 19, spikes: 8, life: .62 }); api.puff(x + 31, y - 12, { n: 3, size: 4.5, vy: -5, life: .72, spread: .5 }); api.sfx('don', x + 60, y - 18, { size: 34, life: .84, col: '#2997FF', edge: '#f5f5f7' }); break;
+          case 'replay-a3-gogo':
+            childSpring(win, button, 'balanced'); api.puff(x, y - 7, { n: 4, size: 6, vy: -5, life: .82, spread: .7 }); api.sfx('gogo', x + 40, y - 18, { size: 38, life: .88, col: '#2997FF', edge: '#f5f5f7' }); break;
+          case 'replay-a4':
+            childSpring(win, button, 'balanced'); api.shards(x, y, { n: 4, speed: 72, size: 2.8, life: .82, arc: .6, grav: 90 }); api.kira(x + 18, y - 11, { r: 6, life: .7, col: '#f5f5f7' }); break;
+          case 'palette-b1':
+            api.ring(x, y, { rx: 23, ry: 10, life: .74, w: 2.2 }); api.kira(x + 14, y - 10, { r: 6, life: .7, col: '#f5f5f7' }); break;
+          case 'palette-b2':
+            api.splash(x, y + 4, { w: 25, h: 10, life: .8 }); break;
+          case 'palette-b3':
+            api.donut(x, y, { r: 10, vx: 7, vy: -8, life: .82, tilt: -.18 }); api.kira(x + 14, y - 10, { r: 5, life: .7, col: '#f5f5f7' }); break;
+          case 'pause-c1':
+            api.wob(x, y, { dir: 1, r: 10, life: .7 }); api.ring(x, y, { rx: 18, ry: 7, life: .66, w: 1.6 }); break;
+          case 'resume-c2':
+            api.lines(x, y, { n: 4, dir: 0, len: 26, spread: 12, life: .64 }); api.ticks(x + 10, y, { n: 3, r: 7, len: 4, dir: 0, life: .6, fan: .3 }); break;
+        }
+        status.textContent = `${key} rendered beside a native study control.`;
+      }
+      async function runComposition(key) {
+        try {
+          const win = childFrame();
+          if (!win || !win.document || !win.SakugaFX) { status.textContent = 'The production preview is still loading.'; return; }
+          const doc = win.document;
+          let button, study = 'top';
+          if (key.startsWith('replay')) { button = doc.getElementById('replay-hero'); study = 'top'; }
+          else if (key.startsWith('palette')) { button = doc.getElementById('peony-palette'); study = 'peony-study'; }
+          else { button = doc.getElementById('peony-pause'); study = 'peony-study'; }
+          if (!button) { status.textContent = `Missing preview control for ${key}.`; return; }
+          doc.getElementById(study)?.scrollIntoView({ block: 'center', behavior: 'instant' });
+          await new Promise((resolve) => win.requestAnimationFrame(() => win.requestAnimationFrame(resolve)));
+          // The production site uses smooth section navigation. Force an instant settle before reading page coordinates.
+          if (button.getBoundingClientRect().top < 0 || button.getBoundingClientRect().bottom > win.innerHeight) {
+            button.scrollIntoView({ block: 'center', behavior: 'instant' });
+            await new Promise((resolve) => win.requestAnimationFrame(resolve));
+          }
+          if (key === 'pause-c1' && button.getAttribute('aria-pressed') === 'true') triggerNative(win, button);
+          if (key === 'resume-c2' && button.getAttribute('aria-pressed') !== 'true') triggerNative(win, button);
+          triggerNative(win, button);
+          if (key.startsWith('palette')) childColors(win, 'peony');
+          else if (key.startsWith('pause') || key.startsWith('resume')) childColors(win, 'peony');
+          addComposition(win, button, key);
+        } catch (error) {
+          status.textContent = `Audition error: ${error.message}`;
+        }
+      }
+      document.querySelectorAll('[data-composition]').forEach((button) => button.addEventListener('click', () => runComposition(button.dataset.composition)));
+      frame.addEventListener('load', () => { status.textContent = 'Production preview loaded. Select a composition to audition.'; });
+    })();
+  </script>
+</body>
+</html>

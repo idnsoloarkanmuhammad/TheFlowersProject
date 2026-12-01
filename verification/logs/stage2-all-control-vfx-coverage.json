@@ -1,0 +1,1017 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "controls_tested": 45,
+  "controls_passed": 45,
+  "records": [
+    {
+      "id": "replay-hero",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 1,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "pause-toggle",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "palette-toggle",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "peony-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "peony-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "peony-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "violet-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "violet-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "violet-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "rose-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "rose-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "rose-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "tulip-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "tulip-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "tulip-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "lavender-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "lavender-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "lavender-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "sunflower-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "sunflower-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "sunflower-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "daisy-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "daisy-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "daisy-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "cherry-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "cherry-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "cherry-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "hydrangea-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "hydrangea-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "hydrangea-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "iris-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "iris-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "iris-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "poppy-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "poppy-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "poppy-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "dahlia-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "dahlia-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "dahlia-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "lotus-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "lotus-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "lotus-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "magnolia-replay",
+      "kind": "replay",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 1,
+        "puff": 1,
+        "sfx": 0,
+        "ring": 0,
+        "kira": 0,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "magnolia-pause",
+      "kind": "pause",
+      "pressed": "true",
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 0,
+        "wob": 1,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    },
+    {
+      "id": "magnolia-palette",
+      "kind": "palette",
+      "pressed": null,
+      "native_events": 1,
+      "effect_delta": {
+        "burst": 0,
+        "puff": 0,
+        "sfx": 0,
+        "ring": 1,
+        "kira": 1,
+        "wob": 0,
+        "lines": 0,
+        "ticks": 0
+      },
+      "native_pass": true,
+      "effect_pass": true
+    }
+  ],
+  "resume_controls_tested": 15,
+  "resume_records": [
+    {
+      "id": "pause-toggle",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "peony-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "violet-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "rose-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "tulip-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "lavender-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "sunflower-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "daisy-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "cherry-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "hydrangea-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "iris-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "poppy-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "dahlia-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "lotus-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    },
+    {
+      "id": "magnolia-pause",
+      "pressed_after": "false",
+      "native_events": 1,
+      "effect_delta": {
+        "lines": 1,
+        "ticks": 1,
+        "wob": 0,
+        "ring": 0
+      },
+      "pass": true
+    }
+  ],
+  "final": {
+    "calls": {
+      "burst": 15,
+      "puff": 15,
+      "sfx": 1,
+      "wob": 15,
+      "ring": 30,
+      "kira": 15,
+      "lines": 15,
+      "ticks": 15
+    },
+    "stateEvents": 60,
+    "canvasAlpha": 0,
+    "calm": false
+  },
+  "page_errors": [],
+  "status": "PASS"
+}

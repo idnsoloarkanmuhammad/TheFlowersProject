@@ -1,0 +1,36 @@
+{
+  "baseline_zip": "THE_FLOWERS_PROJECT_SAKUGA_VFX_EXPANDED(1).zip",
+  "baseline_sha256": "b0bb428a8e2c487e061f954a07ef30cee3fc7e7ff16c05367fdb65d71001a9eb",
+  "sha256_matches_uploaded_sidecar": true,
+  "zip_testzip_error": null,
+  "archive_records_total": 280,
+  "archive_file_records": 258,
+  "archive_directory_records": 22,
+  "baseline_manifest_entries": 257,
+  "old_manifest_mismatches_before_regeneration": [
+    "ANTISLOP-STAGE-2-DURING-AFTER.md",
+    "SAKUGA-VFX-STAGE-2-REPORT.md",
+    "sakuga-feedback.js",
+    "verification/README.md"
+  ],
+  "final_manifest_entries": 263,
+  "project_file_records_including_manifest": 264,
+  "byte_identical_common_files": 253,
+  "modified_preexisting_files": [
+    "ANTISLOP-STAGE-2-DURING-AFTER.md",
+    "MANIFEST-SHA256.txt",
+    "SAKUGA-VFX-STAGE-2-REPORT.md",
+    "sakuga-feedback.js",
+    "verification/README.md"
+  ],
+  "new_followup_files": [
+    "SAKUGA-VFX-STAGE-2-THROTTLE-FIX-REPORT.md",
+    "verification/logs/throttle-fix/baseline-diff.json",
+    "verification/logs/throttle-fix/first-interaction-regression.json",
+    "verification/screenshots/throttle-fix/first-replay-don-desktop.png",
+    "verification/screenshots/throttle-fix/first-replay-don-mobile.png",
+    "verification/tools/test-first-interaction.py"
+  ],
+  "missing_files": [],
+  "status": "PASS"
+}

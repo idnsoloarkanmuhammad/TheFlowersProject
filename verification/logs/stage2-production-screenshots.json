@@ -1,0 +1,158 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "screenshots": 15,
+  "records": [
+    {
+      "viewport": "desktop",
+      "action": "Lily Replay / DON",
+      "screenshot": "replay-don-desktop.png",
+      "canvas": true,
+      "pixels": 1378,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "calm": false
+    },
+    {
+      "viewport": "desktop",
+      "action": "Peony Replay",
+      "screenshot": "replay-secondary-peony-desktop.png",
+      "canvas": true,
+      "pixels": 1050,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "calm": false
+    },
+    {
+      "viewport": "desktop",
+      "action": "Peony Palette",
+      "screenshot": "palette-peony-desktop.png",
+      "canvas": true,
+      "pixels": 519,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "calm": false
+    },
+    {
+      "viewport": "desktop",
+      "action": "Violet Pause",
+      "screenshot": "pause-violet-desktop.png",
+      "canvas": true,
+      "pixels": 383,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "calm": false
+    },
+    {
+      "viewport": "desktop",
+      "action": "Violet Resume",
+      "screenshot": "resume-violet-desktop.png",
+      "canvas": true,
+      "pixels": 229,
+      "scrollWidth": 1440,
+      "width": 1440,
+      "calm": false
+    },
+    {
+      "viewport": "tablet",
+      "action": "Lily Replay / DON",
+      "screenshot": "replay-don-tablet.png",
+      "canvas": true,
+      "pixels": 1104,
+      "scrollWidth": 768,
+      "width": 768,
+      "calm": false
+    },
+    {
+      "viewport": "tablet",
+      "action": "Peony Replay",
+      "screenshot": "replay-secondary-peony-tablet.png",
+      "canvas": true,
+      "pixels": 1178,
+      "scrollWidth": 768,
+      "width": 768,
+      "calm": false
+    },
+    {
+      "viewport": "tablet",
+      "action": "Peony Palette",
+      "screenshot": "palette-peony-tablet.png",
+      "canvas": true,
+      "pixels": 507,
+      "scrollWidth": 768,
+      "width": 768,
+      "calm": false
+    },
+    {
+      "viewport": "tablet",
+      "action": "Violet Pause",
+      "screenshot": "pause-violet-tablet.png",
+      "canvas": true,
+      "pixels": 382,
+      "scrollWidth": 768,
+      "width": 768,
+      "calm": false
+    },
+    {
+      "viewport": "tablet",
+      "action": "Violet Resume",
+      "screenshot": "resume-violet-tablet.png",
+      "canvas": true,
+      "pixels": 215,
+      "scrollWidth": 768,
+      "width": 768,
+      "calm": false
+    },
+    {
+      "viewport": "mobile",
+      "action": "Lily Replay / DON",
+      "screenshot": "replay-don-mobile.png",
+      "canvas": true,
+      "pixels": 1092,
+      "scrollWidth": 390,
+      "width": 390,
+      "calm": false
+    },
+    {
+      "viewport": "mobile",
+      "action": "Peony Replay",
+      "screenshot": "replay-secondary-peony-mobile.png",
+      "canvas": true,
+      "pixels": 1082,
+      "scrollWidth": 390,
+      "width": 390,
+      "calm": false
+    },
+    {
+      "viewport": "mobile",
+      "action": "Peony Palette",
+      "screenshot": "palette-peony-mobile.png",
+      "canvas": true,
+      "pixels": 457,
+      "scrollWidth": 390,
+      "width": 390,
+      "calm": false
+    },
+    {
+      "viewport": "mobile",
+      "action": "Violet Pause",
+      "screenshot": "pause-violet-mobile.png",
+      "canvas": true,
+      "pixels": 314,
+      "scrollWidth": 390,
+      "width": 390,
+      "calm": false
+    },
+    {
+      "viewport": "mobile",
+      "action": "Violet Resume",
+      "screenshot": "resume-violet-mobile.png",
+      "canvas": true,
+      "pixels": 135,
+      "scrollWidth": 390,
+      "width": 390,
+      "calm": false
+    }
+  ],
+  "page_errors": [],
+  "status": "PASS"
+}

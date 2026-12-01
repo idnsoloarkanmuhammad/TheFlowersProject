@@ -1,0 +1,76 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "method": "SakugaFX.Spring + CSS individual scale; one transient RAF manager",
+  "records": [
+    {
+      "level": "subtle",
+      "viewport": "desktop",
+      "active_screenshot": "spring-api-subtle-desktop-active.png",
+      "settled_screenshot": "spring-api-subtle-desktop-settled.png",
+      "mid": {
+        "scale": "1.0026 0.9984",
+        "active": 1,
+        "calm": false
+      },
+      "settled": {
+        "scale": "",
+        "active": 0,
+        "calm": false
+      },
+      "pass": true
+    },
+    {
+      "level": "balanced",
+      "viewport": "desktop",
+      "active_screenshot": "spring-api-balanced-desktop-active.png",
+      "settled_screenshot": "spring-api-balanced-desktop-settled.png",
+      "mid": {
+        "scale": "1.0114 0.9904",
+        "active": 1,
+        "calm": false
+      },
+      "settled": {
+        "scale": "",
+        "active": 0,
+        "calm": false
+      },
+      "pass": true
+    },
+    {
+      "level": "expressive",
+      "viewport": "desktop",
+      "active_screenshot": "spring-api-expressive-desktop-active.png",
+      "settled_screenshot": "spring-api-expressive-desktop-settled.png",
+      "mid": {
+        "scale": "1.0172 0.9806",
+        "active": 1,
+        "calm": false
+      },
+      "settled": {
+        "scale": "",
+        "active": 0,
+        "calm": false
+      },
+      "pass": true
+    },
+    {
+      "level": "balanced",
+      "viewport": "mobile",
+      "active_screenshot": "spring-api-balanced-mobile-active.png",
+      "settled_screenshot": "spring-api-balanced-mobile-settled.png",
+      "mid": {
+        "scale": "1.0128 0.9892",
+        "active": 1,
+        "calm": false
+      },
+      "settled": {
+        "scale": "",
+        "active": 0,
+        "calm": false
+      },
+      "pass": true
+    }
+  ],
+  "page_errors": [],
+  "status": "PASS"
+}

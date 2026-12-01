@@ -1,0 +1,468 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "tests": [
+    {
+      "name": "15 studies \u00d7 3 native control inventory",
+      "status": "PASS",
+      "details": {
+        "total": 45,
+        "counts": {
+          "replay": 15,
+          "pause": 15,
+          "palette": 15
+        },
+        "ids": {
+          "replay": [
+            "replay-hero",
+            "peony-replay",
+            "violet-replay",
+            "rose-replay",
+            "tulip-replay",
+            "lavender-replay",
+            "sunflower-replay",
+            "daisy-replay",
+            "cherry-replay",
+            "hydrangea-replay",
+            "iris-replay",
+            "poppy-replay",
+            "dahlia-replay",
+            "lotus-replay",
+            "magnolia-replay"
+          ],
+          "pause": [
+            "pause-toggle",
+            "peony-pause",
+            "violet-pause",
+            "rose-pause",
+            "tulip-pause",
+            "lavender-pause",
+            "sunflower-pause",
+            "daisy-pause",
+            "cherry-pause",
+            "hydrangea-pause",
+            "iris-pause",
+            "poppy-pause",
+            "dahlia-pause",
+            "lotus-pause",
+            "magnolia-pause"
+          ],
+          "palette": [
+            "palette-toggle",
+            "peony-palette",
+            "violet-palette",
+            "rose-palette",
+            "tulip-palette",
+            "lavender-palette",
+            "sunflower-palette",
+            "daisy-palette",
+            "cherry-palette",
+            "hydrangea-palette",
+            "iris-palette",
+            "poppy-palette",
+            "dahlia-palette",
+            "lotus-palette",
+            "magnolia-palette"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Primary Replay native + burst/puff/DON + transient spring",
+      "status": "PASS",
+      "mid": {
+        "time": 0.14479999999990695,
+        "events": 13,
+        "calls": {
+          "burst": 1,
+          "puff": 1,
+          "sfx": 1
+        },
+        "scale": "0.9971 1.0024",
+        "canvas": true
+      },
+      "after_idle": {
+        "scale": "",
+        "pendingSpring": 0,
+        "pendingCore": 0,
+        "alpha": 0
+      }
+    },
+    {
+      "name": "Secondary Replay burst/puff without repeated SFX",
+      "status": "PASS",
+      "details": {
+        "calls": {
+          "burst": 1,
+          "puff": 1
+        },
+        "palette": "rgb(201, 99, 131)",
+        "swatches": [
+          "rgb(113, 51, 75)",
+          "rgb(201, 99, 131)",
+          "rgb(255, 214, 220)"
+        ]
+      }
+    },
+    {
+      "name": "Palette ring + glint and swatch synchronization",
+      "status": "PASS",
+      "details": {
+        "calls": {
+          "ring": 1,
+          "kira": 1
+        },
+        "accent": "rgb(214, 197, 182)",
+        "swatches": [
+          "rgb(140, 119, 108)",
+          "rgb(214, 197, 182)",
+          "rgb(255, 250, 240)"
+        ],
+        "name": "Porcelain"
+      }
+    },
+    {
+      "name": "Pause wob + ring",
+      "status": "PASS",
+      "details": {
+        "calls": {
+          "wob": 1,
+          "ring": 1
+        },
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "Resume lines + ticks",
+      "status": "PASS",
+      "details": {
+        "calls": {
+          "lines": 1,
+          "ticks": 1
+        },
+        "pressed": "false"
+      }
+    },
+    {
+      "name": "Registry palette reads renderer-provided swatches",
+      "status": "PASS",
+      "details": {
+        "id": "rose-palette",
+        "swatches": [
+          "rgb(163, 72, 46)",
+          "rgb(232, 149, 107)",
+          "rgb(251, 224, 196)"
+        ],
+        "accent": "rgb(232, 149, 107)",
+        "calls": {
+          "ring": 1,
+          "kira": 1
+        }
+      }
+    },
+    {
+      "name": "All 45 native Replay/Pause/Palette actions dispatch their native state events",
+      "status": "PASS",
+      "tested": 45,
+      "missing": []
+    },
+    {
+      "name": "Disabled native button does not trigger action or VFX",
+      "status": "PASS"
+    },
+    {
+      "name": "Rapid repeated clicks coalesced while native action remains responsive",
+      "status": "PASS",
+      "details": {
+        "events": 3,
+        "burst": 1,
+        "puff": 1
+      }
+    },
+    {
+      "name": "VFX primitive failure is isolated from native Replay",
+      "status": "PASS",
+      "native_state_events": 1
+    },
+    {
+      "name": "Experiment dialog, nav, and study rail stay above non-interactive VFX canvas",
+      "status": "PASS",
+      "details": {
+        "open": true,
+        "top": true,
+        "canvasZ": "10",
+        "canvasPointer": "none",
+        "navZ": "100",
+        "railZ": "30"
+      }
+    },
+    {
+      "name": "Keyboard Enter activates native Replay and focus-visible remains",
+      "status": "PASS",
+      "details": {
+        "active": "replay-hero",
+        "outline": "solid",
+        "events": 69
+      }
+    },
+    {
+      "name": "Responsive overflow check at 1440/768/390/320px",
+      "status": "PASS",
+      "details": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "canvasWidth": 1440,
+          "controlRects": [
+            {
+              "id": "replay-hero",
+              "left": 110,
+              "right": 272.671875,
+              "top": 1913.6875,
+              "bottom": 1959.6875
+            },
+            {
+              "id": "pause-toggle",
+              "left": 255,
+              "right": 297,
+              "top": 2113.96875,
+              "bottom": 2155.96875
+            },
+            {
+              "id": "palette-toggle",
+              "left": 310,
+              "right": 442,
+              "top": 2112.96875,
+              "bottom": 2156.96875
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "canvasWidth": 768,
+          "controlRects": [
+            {
+              "id": "replay-hero",
+              "left": 38.390625,
+              "right": 201.0625,
+              "top": 1369.984375,
+              "bottom": 1415.984375
+            },
+            {
+              "id": "pause-toggle",
+              "left": 183.390625,
+              "right": 225.390625,
+              "top": 1646.15625,
+              "bottom": 1688.15625
+            },
+            {
+              "id": "palette-toggle",
+              "left": 238.390625,
+              "right": 370.390625,
+              "top": 1645.15625,
+              "bottom": 1689.15625
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "bodyScrollWidth": 390,
+          "canvasWidth": 390,
+          "controlRects": [
+            {
+              "id": "replay-hero",
+              "left": 25,
+              "right": 208.140625,
+              "top": 1286.671875,
+              "bottom": 1330.671875
+            },
+            {
+              "id": "pause-toggle",
+              "left": 164,
+              "right": 208,
+              "top": 1734.515625,
+              "bottom": 1778.515625
+            },
+            {
+              "id": "palette-toggle",
+              "left": 221,
+              "right": 347,
+              "top": 1734.515625,
+              "bottom": 1778.515625
+            }
+          ]
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "bodyScrollWidth": 320,
+          "canvasWidth": 320,
+          "controlRects": [
+            {
+              "id": "replay-hero",
+              "left": 25,
+              "right": 208.140625,
+              "top": 1204.15625,
+              "bottom": 1248.15625
+            },
+            {
+              "id": "pause-toggle",
+              "left": 123.5,
+              "right": 167.5,
+              "top": 1566.3125,
+              "bottom": 1610.3125
+            },
+            {
+              "id": "palette-toggle",
+              "left": 175.5,
+              "right": 283.5,
+              "top": 1566.3125,
+              "bottom": 1610.3125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "prefers-reduced-motion from initial load suppresses VFX and spring loops while native controls work",
+      "status": "PASS",
+      "details": {
+        "calm": true,
+        "canvas": false,
+        "spring": 0,
+        "core": 0,
+        "events": 18
+      },
+      "page_errors": []
+    },
+    {
+      "name": "Reduced-motion idle has no VFX RAF callbacks",
+      "status": "PASS",
+      "details": {
+        "pending": 0,
+        "spring": 0,
+        "core": 0
+      }
+    },
+    {
+      "name": "Dynamic reduced-motion change clears VFX canvas and cancels both pending VFX loops",
+      "status": "PASS",
+      "before": {
+        "media": false,
+        "spring": 1,
+        "core": 1,
+        "scale": "1.0196 0.9836",
+        "canvas": true
+      },
+      "after": {
+        "media": true,
+        "calm": true,
+        "spring": 0,
+        "core": 0,
+        "raf": [
+          {
+            "id": 53,
+            "kind": "other",
+            "callback": "frame",
+            "stack": [
+              "    at Object.request (<anonymous>:1:193)",
+              "    at window.requestAnimationFrame (<anonymous>:1:812)",
+              "    at wakeScheduler (<anonymous>:340:13)"
+            ]
+          }
+        ],
+        "scale": "",
+        "alpha": 0
+      },
+      "page_errors": []
+    },
+    {
+      "name": "Returning to no-preference does not auto-start effects",
+      "status": "PASS",
+      "details": {
+        "calm": false,
+        "spring": 0,
+        "core": 0
+      }
+    },
+    {
+      "name": "Coarse pointer/touch Replay activation",
+      "status": "PASS",
+      "details": {
+        "events": 13,
+        "canvas": true,
+        "overflow": false
+      },
+      "page_errors": []
+    }
+  ],
+  "page_errors": [],
+  "console_errors": [],
+  "inventory": {
+    "total": 45,
+    "counts": {
+      "replay": 15,
+      "pause": 15,
+      "palette": 15
+    },
+    "ids": {
+      "replay": [
+        "replay-hero",
+        "peony-replay",
+        "violet-replay",
+        "rose-replay",
+        "tulip-replay",
+        "lavender-replay",
+        "sunflower-replay",
+        "daisy-replay",
+        "cherry-replay",
+        "hydrangea-replay",
+        "iris-replay",
+        "poppy-replay",
+        "dahlia-replay",
+        "lotus-replay",
+        "magnolia-replay"
+      ],
+      "pause": [
+        "pause-toggle",
+        "peony-pause",
+        "violet-pause",
+        "rose-pause",
+        "tulip-pause",
+        "lavender-pause",
+        "sunflower-pause",
+        "daisy-pause",
+        "cherry-pause",
+        "hydrangea-pause",
+        "iris-pause",
+        "poppy-pause",
+        "dahlia-pause",
+        "lotus-pause",
+        "magnolia-pause"
+      ],
+      "palette": [
+        "palette-toggle",
+        "peony-palette",
+        "violet-palette",
+        "rose-palette",
+        "tulip-palette",
+        "lavender-palette",
+        "sunflower-palette",
+        "daisy-palette",
+        "cherry-palette",
+        "hydrangea-palette",
+        "iris-palette",
+        "poppy-palette",
+        "dahlia-palette",
+        "lotus-palette",
+        "magnolia-palette"
+      ]
+    }
+  },
+  "page_errors_final": [],
+  "console_errors_final": [],
+  "status": "PASS"
+}

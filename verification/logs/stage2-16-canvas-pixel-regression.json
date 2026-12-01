@@ -1,0 +1,95 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "reduced_motion": "reduce",
+  "viewport": "1440x900",
+  "baseline_count": 16,
+  "stage2_count": 16,
+  "matching_canvas_count": 16,
+  "diff_count": 0,
+  "diffs": [],
+  "baseline_page_errors": [],
+  "stage2_page_errors": [],
+  "canvas_details": {
+    "cover-screen": {
+      "sha256_png": "f941879c169b8ffbd6f1a58dfde831fe0b200412fffc92f989fccedcea9ab7c5",
+      "width": 1440,
+      "height": 900
+    },
+    "screen": {
+      "sha256_png": "706a077ccac5c320ae8343e1188b9e37c0c34c91bba84dfbb4e76da5f13b26fa",
+      "width": 1440,
+      "height": 900
+    },
+    "peony-screen": {
+      "sha256_png": "2747924dc2b43b3f578d246ee6dd077691564a2a354eeebb2ecbfda8d35e17e5",
+      "width": 1440,
+      "height": 848
+    },
+    "violet-screen": {
+      "sha256_png": "e383d722b885ce91e0d575d42348f6b85e08fd79cfd42e04bcc2be88d2330ed0",
+      "width": 1440,
+      "height": 848
+    },
+    "rose-screen": {
+      "sha256_png": "921554f472cc25784a63a0dbf988c606a22a6e0a72cfbb32a801977698be9c37",
+      "width": 1440,
+      "height": 848
+    },
+    "tulip-screen": {
+      "sha256_png": "01a90d7992ea0aaea012775222639ea2e93630ad0d577fb138e21ed6dc820061",
+      "width": 1440,
+      "height": 848
+    },
+    "lavender-screen": {
+      "sha256_png": "7b0b7b5ac82a0c5cd6bb4ed68222254114328c23355cf27991e01f3d804c5ae6",
+      "width": 1440,
+      "height": 848
+    },
+    "sunflower-screen": {
+      "sha256_png": "0b816bcf02da6f46b64c1a8fcfbe76fc343e56e4babeda185334c160dec5d159",
+      "width": 1440,
+      "height": 848
+    },
+    "daisy-screen": {
+      "sha256_png": "9479f220f9d32090175eed40e0d88f0a634b8611cb03f2bdce01611e3bd48359",
+      "width": 1440,
+      "height": 848
+    },
+    "cherry-screen": {
+      "sha256_png": "7fe66e0c3951ff2401402572f3037b0e6cf5d124cb1b35c297a0c20cb6e2d0cc",
+      "width": 1440,
+      "height": 848
+    },
+    "hydrangea-screen": {
+      "sha256_png": "a0f83c6f5ad7ec4efd246006a7286968511cb669cfe7110ac9ae61ee083ca9d1",
+      "width": 1440,
+      "height": 848
+    },
+    "iris-screen": {
+      "sha256_png": "3f9edcf46b8abae00571ddf569822703ed65991ffc27671c11b3198ddb171b67",
+      "width": 1440,
+      "height": 848
+    },
+    "poppy-screen": {
+      "sha256_png": "589383f1841e1fe44a855e315f2e9042f162832603bcabe4de370937d1906590",
+      "width": 1440,
+      "height": 848
+    },
+    "dahlia-screen": {
+      "sha256_png": "86dfa2deaed3c019200f7beaf245cd01d54199a9a55496b34abb57e9c9da205e",
+      "width": 1440,
+      "height": 848
+    },
+    "lotus-screen": {
+      "sha256_png": "7a11fd2a925e5a408c3d218e00572cb42faa932c1698f09ca343485db6909625",
+      "width": 1440,
+      "height": 848
+    },
+    "magnolia-screen": {
+      "sha256_png": "9ad6b81913f06a440b213586b67c20308d5cda3ed54f66e90290a45defc7aa6e",
+      "width": 1440,
+      "height": 848
+    }
+  },
+  "status": "PASS"
+}

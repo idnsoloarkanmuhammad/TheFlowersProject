@@ -1,0 +1,49 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "tests": [
+    {
+      "name": "Experiment open, rate input, reset do not trigger VFX",
+      "status": "PASS",
+      "details": {
+        "open": true,
+        "calls": {},
+        "canvas": false,
+        "rate": "1"
+      }
+    },
+    {
+      "name": "Keyboard Space activates native Pause and its visual response",
+      "status": "PASS",
+      "details": {
+        "active": "pause-toggle",
+        "pressed": "true",
+        "calls": {
+          "wob": 1,
+          "ring": 1
+        }
+      }
+    },
+    {
+      "name": "Navigation activation does not trigger VFX",
+      "status": "PASS",
+      "details": {
+        "calls": {},
+        "canvasAlpha": 0
+      }
+    },
+    {
+      "name": "Rapid burst on secondary study coalesces VFX and preserves native event count",
+      "status": "PASS",
+      "details": {
+        "native": 3,
+        "calls": {
+          "burst": 1,
+          "puff": 1
+        }
+      }
+    }
+  ],
+  "page_errors": [],
+  "console_errors": [],
+  "status": "PASS"
+}

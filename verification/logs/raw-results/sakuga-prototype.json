@@ -1,0 +1,596 @@
+{
+  "date": "2026-11-30",
+  "project": "The Flowers Project v4",
+  "mode": "antislop DURING",
+  "browser": {
+    "name": "Chromium",
+    "version": "144.0.7559.96",
+    "automation": "Playwright page.set_content",
+    "playwright_version": "1.57.0",
+    "node_version": "v22.16.0"
+  },
+  "source_verification": {
+    "input_zip": {
+      "file": "THE_FLOWERS_PROJECT_FINAL.zip",
+      "sha256": "ad996edf95ab3178540749c294011d607764d68f2e98bd34d7e607da39a15d23",
+      "expected_sha256": "ad996edf95ab3178540749c294011d607764d68f2e98bd34d7e607da39a15d23",
+      "match": true,
+      "crc": "PASS",
+      "manifest_entries": "107/107 PASS"
+    },
+    "upstream_core": {
+      "file": "core.js",
+      "revision": "c3dabb173928a3ad2372183103caf2e6f50953d0",
+      "bytes": 40621,
+      "physical_lines": 258,
+      "loc": 249,
+      "sha256": "f0518dd7d4dd1986eab2c9c76796421f4c827e91eac627f4c91a63c362c79419",
+      "git_blob_sha1": "0d13688c2d254a35f4662194b0b845216e14ddb1",
+      "git_blob_exact_match": true,
+      "vendored_upstream_copy_match": true,
+      "license": "MIT",
+      "license_sha256": "056e3d84530a1353df8ccad533823e2fd3a8cd94bec7dac2342b1d33eb60d624"
+    },
+    "runtime_core": {
+      "file": "vendor/sakuga-vfx/core.js",
+      "sha256": "7cee1febe233fb04243dfcd0cd297a6684cf842d3176af4394fc4e6717b7f98c",
+      "upstream_diff_hunks": 2,
+      "patch": "Reduced-motion active-effect cleanup only; original upstream copy preserved."
+    }
+  },
+  "source_diff": {
+    "existing_files_modified": [
+      "index.html",
+      "site.js",
+      "apple.css"
+    ],
+    "added_files": [
+      "THIRD-PARTY-NOTICES.md",
+      "vendor/sakuga-vfx/LICENSE",
+      "vendor/sakuga-vfx/README.md",
+      "vendor/sakuga-vfx/LOCAL-PATCH.md",
+      "vendor/sakuga-vfx/core.js",
+      "vendor/sakuga-vfx/core.upstream.js",
+      "SAKUGA-VFX-PROTOTYPE-REPORT.md",
+      "anti-slop/antislop-during-sakuga-001.md",
+      "anti-slop/antislop-after-sakuga-001.md"
+    ],
+    "protected_sources_unchanged": {
+      "engine.js": true,
+      "bouquet.js": true,
+      "studies.js": true,
+      "cover.js": true,
+      "peony.js": true,
+      "violet.js": true,
+      "flowers": true
+    },
+    "only_two_targets_enabled": [
+      "#replay-hero",
+      "#palette-toggle"
+    ],
+    "note": "#replay-hero is located in section #top (Lily), not in #cover-study."
+  },
+  "api": {
+    "SakugaFX.ticks": {
+      "present": true,
+      "n": 3,
+      "life_seconds": 0.24,
+      "uses_shared_raf": true
+    },
+    "SakugaFX.P.accent": {
+      "present": true,
+      "runtime_value": "#2997FF",
+      "source_token": "--blue"
+    },
+    "SakugaFX.at": {
+      "present": true
+    },
+    "custom_elements_used": false,
+    "squashy_used": false
+  },
+  "browser_tests": {
+    "normal_motion_initial": {
+      "calm": false,
+      "pending": 0,
+      "total": 0,
+      "flowerCanvases": 16,
+      "fxCanvas": false
+    },
+    "replay_during": {
+      "pending": 1,
+      "total": 2,
+      "accent": "#2997FF",
+      "canvas": true,
+      "state": {
+        "paletteName": "Pink",
+        "paletteIndex": 0,
+        "palettes": [
+          "Pink",
+          "Porcelain",
+          "Garden"
+        ],
+        "paused": false,
+        "playbackRate": 1,
+        "time": 0
+      }
+    },
+    "replay_idle": {
+      "pending": 0,
+      "total": 9
+    },
+    "palette_before": "Pink",
+    "palette_during": {
+      "palette": "Porcelain",
+      "pending": 1,
+      "total": 16
+    },
+    "palette_idle": {
+      "pending": 0,
+      "total": 23
+    },
+    "reduced_motion_dynamic_cancel": {
+      "calm": true,
+      "pending": 0,
+      "total": 29,
+      "alpha": 0
+    },
+    "reduced_motion_after_interactions": {
+      "pending": 0,
+      "total": 29,
+      "state": {
+        "paletteName": "Garden",
+        "paletteIndex": 2,
+        "palettes": [
+          "Pink",
+          "Porcelain",
+          "Garden"
+        ],
+        "paused": false,
+        "playbackRate": 1,
+        "time": 0.2854000000001397
+      }
+    },
+    "reduced_motion_no_new_raf": true,
+    "reduced_motion_initial_load": {
+      "calm": true,
+      "pending": 0,
+      "total": 0,
+      "canvas": false,
+      "flowerCanvases": 16
+    },
+    "mobile_reduced_motion": {
+      "state": {
+        "paletteName": "Porcelain",
+        "paletteIndex": 1,
+        "palettes": [
+          "Pink",
+          "Porcelain",
+          "Garden"
+        ],
+        "paused": false,
+        "playbackRate": 1,
+        "time": 0.12139999999995348
+      },
+      "overflow": 0,
+      "replayHeight": 44,
+      "paletteHeight": 44,
+      "sakugaTotal": 0,
+      "canvas": false
+    },
+    "error_injection_replay_isolation": {
+      "time": 0.05490000000009331,
+      "pending": 0
+    },
+    "errors": [],
+    "console_warnings": [],
+    "other_14_studies_controls": [
+      {
+        "id": "peony",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "violet",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "rose",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "tulip",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "lavender",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "sunflower",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "daisy",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "cherry",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "hydrangea",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "iris",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "poppy",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "dahlia",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "lotus",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      },
+      {
+        "id": "magnolia",
+        "hasApi": true,
+        "replayStateChanged": true,
+        "replayTime": 0,
+        "replayPaused": false,
+        "paletteChanged": true,
+        "paletteIndex": 1
+      }
+    ],
+    "other_14_studies_all_pass": true,
+    "other_studies_vfx_raf_total": 0,
+    "native_keyboard_and_focus": {
+      "replay_focus_visible": {
+        "matches": true,
+        "outline": "solid",
+        "outlineWidth": "2px"
+      },
+      "replay_after_enter": {
+        "time": 0.08719999999999982,
+        "paused": false,
+        "fxFrames": 0,
+        "fxCanvas": false
+      },
+      "palette_after_space": "Porcelain"
+    },
+    "layout_no_shift": true,
+    "stacking_and_dialog": {
+      "id": "",
+      "open": true,
+      "modal": true,
+      "z": "auto",
+      "canvasZ": "10",
+      "pointer": "none",
+      "centerElement": "select",
+      "centerInsideDialog": true,
+      "pending": 1
+    },
+    "responsive_overflow": {
+      "desktop_1440x900": 0,
+      "tablet_768x1024": 0,
+      "mobile_320x780": 0,
+      "mobile_control_heights": [
+        44,
+        44
+      ]
+    },
+    "visual_regression": {
+      "flower_canvases": 16,
+      "all_16_pixel_identical": true,
+      "per_canvas": {
+        "cover-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "peony-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "violet-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "rose-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "tulip-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "lavender-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "sunflower-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "daisy-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "cherry-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "hydrangea-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "iris-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "poppy-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "dahlia-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "lotus-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        },
+        "magnolia-screen": {
+          "pixel_identical": true,
+          "changed_channels": 0,
+          "mean_abs_difference": 0.0
+        }
+      },
+      "baseline_state": {
+        "paletteName": "Pink",
+        "paletteIndex": 0,
+        "palettes": [
+          "Pink",
+          "Porcelain",
+          "Garden"
+        ],
+        "paused": true,
+        "playbackRate": 1,
+        "time": 20
+      },
+      "prototype_state": {
+        "paletteName": "Pink",
+        "paletteIndex": 0,
+        "palettes": [
+          "Pink",
+          "Porcelain",
+          "Garden"
+        ],
+        "paused": true,
+        "playbackRate": 1,
+        "time": 20
+      },
+      "screenshot_before_after_pixel_difference": 0,
+      "screenshot_pixel_identical": true,
+      "screenshot_paths": [
+        "verification/screenshots/sakuga/before-lily.png",
+        "verification/screenshots/sakuga/after-lily-idle.png",
+        "verification/screenshots/sakuga/after-palette-vfx.png"
+      ]
+    }
+  },
+  "static_checks": {
+    "input_zip_sha256": "ad996edf95ab3178540749c294011d607764d68f2e98bd34d7e607da39a15d23",
+    "input_zip_exists": true,
+    "core_attachment_sha256": "f0518dd7d4dd1986eab2c9c76796421f4c827e91eac627f4c91a63c362c79419",
+    "vendor_upstream_sha256": "f0518dd7d4dd1986eab2c9c76796421f4c827e91eac627f4c91a63c362c79419",
+    "upstream_copy_exact": true,
+    "baseline_zip_sha_expected": true,
+    "license_sha256": "056e3d84530a1353df8ccad533823e2fd3a8cd94bec7dac2342b1d33eb60d624",
+    "license_text_contains_mit": true,
+    "node_check_site.js": {
+      "returncode": 0,
+      "stderr": ""
+    },
+    "node_check_vendor/sakuga-vfx/core.js": {
+      "returncode": 0,
+      "stderr": ""
+    },
+    "node_check_vendor/sakuga-vfx/core.upstream.js": {
+      "returncode": 0,
+      "stderr": ""
+    },
+    "core_diff_hunks": 2,
+    "core_diff_lines": [
+      "--- upstream/core.js",
+      "+++ vendor/sakuga-vfx/core.js",
+      "@@ -26,7 +26,11 @@",
+      " document.head.append(Object.assign(document.createElement('style'), { textContent: pageCss }));",
+      " ",
+      " const reduce = matchMedia('(prefers-reduced-motion: reduce)');",
+      "-let calm = reduce.matches; reduce.addEventListener?.('change', (e) => { calm = e.matches; });",
+      "+let calm = reduce.matches;",
+      "+reduce.addEventListener?.('change', (e) => {",
+      "+  calm = e.matches;",
+      "+  if (calm) clearEffects();",
+      "+});",
+      " ",
+      " // ───────── layers ─────────",
+      " // The front layer is one fixed canvas over the whole page. A component can also have a back layer: a canvas inside it, behind the control.",
+      "@@ -65,6 +69,21 @@",
+      " // One loop for every component. later() runs on this clock, not on setTimeout, so a film can step it a frame at a time.",
+      " let now = 0, last = 0, running = false;",
+      " const frames = new Set(), timers = [];",
+      "+function clearEffects() {",
+      "+  for (const L of layers) {",
+      "+    L.live.length = 0;",
+      "+    L.dirty = false;",
+      "+    if (L.g && L.c) {",
+      "+      L.g.save();",
+      "+      L.g.setTransform(1, 0, 0, 1, 0, 0);",
+      "+      L.g.clearRect(0, 0, L.c.width, L.c.height);",
+      "+      L.g.restore();",
+      "+    }",
+      "+  }",
+      "+  // In effects-only use (this project), let the already queued callback exit",
+      "+  // at loop()'s running guard instead of scheduling another animation frame.",
+      "+  if (!frames.size && !timers.length) running = false;",
+      "+}",
+      " const later = (ms, f) => { timers.push({ at: now + ms / 1000, f }); start(); };",
+      " function advance(dt) {",
+      "   now += dt;"
+    ],
+    "protected_unchanged": {
+      "engine.js": true,
+      "bouquet.js": true,
+      "studies.js": true,
+      "cover.js": true,
+      "peony.js": true,
+      "violet.js": true,
+      "flowers": true
+    },
+    "javascript_syntax_all": {
+      "files": 25,
+      "passed": 25,
+      "failed": 0
+    },
+    "css_parse_all": {
+      "styles.css": {
+        "rules": 153,
+        "errors": []
+      },
+      "studies.css": {
+        "rules": 66,
+        "errors": []
+      },
+      "apple.css": {
+        "rules": 155,
+        "errors": []
+      }
+    },
+    "runtime_core_sha256": "7cee1febe233fb04243dfcd0cd297a6684cf842d3176af4394fc4e6717b7f98c"
+  },
+  "not_tested": [
+    "Firefox",
+    "Safari",
+    "physical iOS/Android devices",
+    "manual VoiceOver/NVDA/TalkBack screen-reader testing",
+    "long-duration CPU/battery profiling on physical hardware",
+    "production deployment browser navigation"
+  ],
+  "overall": {
+    "prototype_acceptance": "PASS in tested Chromium environment",
+    "broader_integration": "NOT STARTED",
+    "source_input_modified": false
+  },
+  "post_extraction_smoke": {
+    "date": "2026-11-30",
+    "artifact": "THE_FLOWERS_PROJECT_SAKUGA_VFX.zip",
+    "run": "post-extraction browser smoke",
+    "extracted_directory": "verification-only workspace (clean directory)",
+    "browser": {
+      "name": "Chromium",
+      "version": "144.0.7559.96",
+      "automation": "Playwright page.set_content"
+    },
+    "result": "PASS",
+    "checks": {
+      "SakugaFX_loaded": true,
+      "BouquetScene_loaded": true,
+      "flower_canvas_count": 16,
+      "VFX_pending_on_idle": 0,
+      "Replay_triggers_transient_canvas": true,
+      "project_action_accent": "#2997FF",
+      "pending_after_500ms_idle": 0,
+      "page_errors": [],
+      "console_warnings": []
+    }
+  }
+}

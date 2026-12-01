@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-30",
+  "artifact": "THE_FLOWERS_PROJECT_SAKUGA_VFX.zip",
+  "run": "post-extraction browser smoke",
+  "extracted_directory": "verification-only workspace (clean directory)",
+  "browser": {
+    "name": "Chromium",
+    "version": "144.0.7559.96",
+    "automation": "Playwright page.set_content"
+  },
+  "result": "PASS",
+  "checks": {
+    "SakugaFX_loaded": true,
+    "BouquetScene_loaded": true,
+    "flower_canvas_count": 16,
+    "VFX_pending_on_idle": 0,
+    "Replay_triggers_transient_canvas": true,
+    "project_action_accent": "#2997FF",
+    "pending_after_500ms_idle": 0,
+    "page_errors": [],
+    "console_warnings": []
+  }
+}

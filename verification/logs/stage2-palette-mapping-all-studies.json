@@ -1,0 +1,153 @@
+{
+  "browser": "Chromium 144.0.7559.96",
+  "tested": 15,
+  "results": [
+    {
+      "id": "palette-toggle",
+      "swatches": [],
+      "accent": "#2997FF",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "peony-palette",
+      "swatches": [
+        "rgb(140, 119, 108)",
+        "rgb(214, 197, 182)",
+        "rgb(255, 250, 240)"
+      ],
+      "accent": "rgb(214, 197, 182)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "violet-palette",
+      "swatches": [
+        "rgb(23, 45, 89)",
+        "rgb(92, 133, 184)",
+        "rgb(216, 233, 246)"
+      ],
+      "accent": "rgb(92, 133, 184)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "rose-palette",
+      "swatches": [
+        "rgb(163, 72, 46)",
+        "rgb(232, 149, 107)",
+        "rgb(251, 224, 196)"
+      ],
+      "accent": "rgb(232, 149, 107)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "tulip-palette",
+      "swatches": [
+        "rgb(76, 47, 110)",
+        "rgb(154, 108, 203)",
+        "rgb(230, 208, 242)"
+      ],
+      "accent": "rgb(154, 108, 203)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "lavender-palette",
+      "swatches": [
+        "rgb(47, 63, 134)",
+        "rgb(107, 134, 214)",
+        "rgb(195, 208, 244)"
+      ],
+      "accent": "rgb(107, 134, 214)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "sunflower-palette",
+      "swatches": [
+        "rgb(90, 31, 16)",
+        "rgb(194, 86, 31)",
+        "rgb(244, 179, 106)"
+      ],
+      "accent": "rgb(194, 86, 31)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "daisy-palette",
+      "swatches": [
+        "rgb(184, 88, 111)",
+        "rgb(241, 182, 195)",
+        "rgb(242, 194, 48)"
+      ],
+      "accent": "rgb(241, 182, 195)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "cherry-palette",
+      "swatches": [
+        "rgb(162, 58, 104)",
+        "rgb(229, 111, 160)",
+        "rgb(249, 196, 218)"
+      ],
+      "accent": "rgb(229, 111, 160)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "hydrangea-palette",
+      "swatches": [
+        "rgb(162, 63, 121)",
+        "rgb(234, 143, 192)",
+        "rgb(251, 213, 232)"
+      ],
+      "accent": "rgb(234, 143, 192)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "iris-palette",
+      "swatches": [
+        "rgb(122, 31, 61)",
+        "rgb(224, 129, 58)",
+        "rgb(255, 217, 160)"
+      ],
+      "accent": "rgb(224, 129, 58)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "poppy-palette",
+      "swatches": [
+        "rgb(154, 58, 42)",
+        "rgb(240, 128, 96)",
+        "rgb(255, 214, 188)"
+      ],
+      "accent": "rgb(240, 128, 96)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "dahlia-palette",
+      "swatches": [
+        "rgb(61, 12, 29)",
+        "rgb(143, 29, 58)",
+        "rgb(224, 122, 138)"
+      ],
+      "accent": "rgb(143, 29, 58)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "lotus-palette",
+      "swatches": [
+        "rgb(141, 154, 154)",
+        "rgb(232, 238, 238)",
+        "rgb(255, 255, 255)"
+      ],
+      "accent": "rgb(232, 238, 238)",
+      "expectedFallback": "#2997FF"
+    },
+    {
+      "id": "magnolia-palette",
+      "swatches": [
+        "rgb(143, 138, 106)",
+        "rgb(236, 230, 208)",
+        "rgb(255, 253, 244)"
+      ],
+      "accent": "rgb(236, 230, 208)",
+      "expectedFallback": "#2997FF"
+    }
+  ],
+  "status": "PASS"
+}
